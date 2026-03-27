@@ -1,5 +1,7 @@
-* {
-  margin: 0;
+* { 
+  margin: 0; /* Reset default spacing and fix box sizing */
+  padding: 0; 
+  box-sizing: border-box; 
 }
 
 body {
@@ -9,7 +11,7 @@ body {
   align-items: center;
   height: 100vh;
   background-color: hsl(47, 88%, 63%);
-  font-family: Figtree, Arial;
+  font-family: Figtree, sans-serif; /* generic fallaback just in case*/
 }
 
 .attribution { 
@@ -17,7 +19,6 @@ body {
   text-align: center; 
   position: fixed; 
   bottom: 20px; 
-  display: none; 
 }
 .attribution a { color: hsl(228, 45%, 44%); }
 
@@ -33,12 +34,11 @@ body {
 .illustration {
   width: 100%;
   border-radius: 10px;
-  display: inline-block
 }
 
 .status {
   display: inline-block;
-  padding: 5px 10px 5px 10px;
+  padding: 5px 10px;
   margin: 16px 0px 10px 0px;
   border-radius: 4px;
   background-color: hsl(47, 88%, 63%);
@@ -50,9 +50,15 @@ body {
   font-size: 13px;
   font-weight: 600;
   margin-bottom: 10px;
+  display: block
 }
 
+article a {
+  text-decoration: none;
+}
+  
 .title {
+  color: rgb(0, 0, 0);
   font-size: 22px;
   margin-bottom: 10px;
   font-weight: 800;
