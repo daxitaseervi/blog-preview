@@ -56,6 +56,12 @@ body {
   font-size: 22px;
   margin-bottom: 10px;
   font-weight: 800;
+  transition: color 0.15s;
+}
+
+.title:hover {
+  cursor: pointer;
+  color: hsl(47, 88%, 63%);
 }
 
 .description {
